@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Jacell Jamble: full-stack, blockchain core, AI/ML and game developer. Founder of xDEVS, SDE intern at Arham Fintech, Google Student Ambassador, TEDxCRCE curator, 8+ hackathon wins."/>
+<img src="assets/hero.svg" width="100%" alt="Jacell Jamble: full-stack, blockchain core, AI/ML and game developer. Founder of xDEVS, Google Student Ambassador, TEDxCRCE curator, 8+ hackathon wins."/>
 
 <a href="https://jacell.tech"><img src="assets/btn-portfolio.svg" height="40" alt="jacell.tech"/></a>
 <a href="https://xdevs.in"><img src="assets/btn-xdevs.svg" height="40" alt="xdevs.in"/></a>

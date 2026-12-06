@@ -182,7 +182,7 @@ def hero():
     line = "".join(ts(s, c) for s, c in cmd) + ts(" ▋", CY, cls="cur")
     body += f'<g clip-path="url(#type)">{T(40, 78, line, 14, raw=True)}</g>'
     body += (f'<g class="fade" style="animation-delay:2.4s">'
-             + T(40, 102, ts("[ok] ", GR, 700) + ts("genesis loaded · validator online · peers: xDEVS, Arham Fintech, Google", DIM), 12, raw=True)
+             + T(40, 102, ts("[ok] ", GR, 700) + ts("genesis loaded · validator online · peers: xDEVS, Google, TEDxCRCE", DIM), 12, raw=True)
              + '</g>')
 
     # glitch name
@@ -195,13 +195,12 @@ def hero():
 
     # node status panel
     px, py = 650, 56
-    body += f'<rect x="{px}" y="{py}" width="310" height="180" rx="10" fill="{PANEL}" fill-opacity=".85" stroke="{LINE}"/>'
+    body += f'<rect x="{px}" y="{py}" width="310" height="156" rx="10" fill="{PANEL}" fill-opacity=".85" stroke="{LINE}"/>'
     body += f'<circle class="blink" cx="{px + 18}" cy="{py + 21}" r="4" fill="{GR}"/>'
     body += T(px + 30, py + 25, "NODE STATUS", 11, DIM, 700, extra='letter-spacing="2"')
     body += T(px + 294, py + 25, "online", 11, GR, 400, "end")
     body += f'<line x1="{px}" y1="{py + 36}" x2="{px + 310}" y2="{py + 36}" stroke="{LINE}"/>'
-    rows = [("FOUNDER", "xDEVS · 7 clients shipped"), ("SDE", "Arham Fintech"),
-            ("GOOGLE", "Student Ambassador"), ("TEDx", "Curator @ TEDxCRCE"), ("STAKE", "8+ hackathon wins")]
+    rows = [("FOUNDER", "xDEVS · 7 clients shipped"), ("GOOGLE", "Student Ambassador"), ("TEDx", "Curator @ TEDxCRCE"), ("STAKE", "8+ hackathon wins")]
     for i, (k, v) in enumerate(rows):
         y = py + 60 + i * 24
         body += (f'<g class="fade" style="animation-delay:{0.3 + i * 0.15:.2f}s">'
